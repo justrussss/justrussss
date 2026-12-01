@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="justrussss — a small cat runs across a moonlit maroon skyline">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#030102"/>
+      <stop offset="0.7" stop-color="#0d0407"/>
+      <stop offset="1" stop-color="#22070e"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#b32842"/>
+      <stop offset="0.7" stop-color="#800020"/>
+      <stop offset="1" stop-color="#5a0016"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0.55" stop-color="#800020" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#800020" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e2a9b3"/>
+    </linearGradient>
+    <linearGradient id="catfill" gradientUnits="userSpaceOnUse" x1="0" y1="-3" x2="0" y2="31">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e2a9b3"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1200" height="400" rx="18"/></clipPath>
+    <style>
+      .t { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+      .m { font-family: 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace; }
+      .run { animation: run 11s linear infinite; }
+      .bob { animation: bob .36s ease-in-out infinite; }
+      .fa { animation: fa .36s steps(1) infinite; }
+      .fb { animation: fb .36s steps(1) infinite; }
+      .tw { animation: tw 3.2s ease-in-out infinite; }
+      .tw2 { animation: tw 4s ease-in-out infinite 1.2s; }
+      .tw3 { animation: tw 2.6s ease-in-out infinite .5s; }
+      .road { animation: road 1.2s linear infinite; }
+      @keyframes run { from { transform: translateX(-140px) } to { transform: translateX(1340px) } }
+      @keyframes bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-3px) } }
+      @keyframes fa { 50% { opacity: 0 } }
+      @keyframes fb { 0% { opacity: 0 } 50% { opacity: 1 } }
+      @keyframes tw { 0%,100% { opacity: .2 } 50% { opacity: 1 } }
+      @keyframes road { to { transform: translateX(-40px) } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="400" fill="url(#sky)"/>
+
+    <!-- moon -->
+    <circle cx="960" cy="150" r="170" fill="url(#halo)"/>
+    <circle cx="960" cy="150" r="96" fill="url(#moon)"/>
+    <g fill="#5a0016" fill-opacity="0.55">
+      <circle cx="930" cy="125" r="16"/>
+      <circle cx="990" cy="185" r="11"/>
+      <circle cx="1000" cy="118" r="7"/>
+    </g>
+
+    <!-- stars -->
+    <g fill="#f2c9d0">
+      <circle class="tw" cx="620" cy="60" r="1.8"/>
+      <circle class="tw2" cx="720" cy="120" r="1.4"/>
+      <circle class="tw3" cx="1120" cy="300" r="1.6"/>
+      <circle class="tw" cx="1150" cy="60" r="1.4"/>
+      <circle class="tw2" cx="560" cy="180" r="1.2"/>
+      <circle class="tw3" cx="800" cy="40" r="1.5"/>
+    </g>
+    <g class="tw2" stroke="#c0304a" stroke-width="2"><path d="M680 250 h12 M686 244 v12"/></g>
+    <g class="tw" stroke="#c0304a" stroke-width="2"><path d="M1100 140 h12 M1106 134 v12"/></g>
+
+    <!-- skyline -->
+    <path d="M520 342 V300 h40 v-26 h30 v26 h24 V262 h46 v80 Z
+             M700 342 V286 h34 v-20 h22 v76 Z
+             M780 342 V250 h52 v92 Z
+             M850 342 V292 h30 v-14 h36 v64 Z
+             M940 342 V270 h44 v72 Z
+             M1000 342 V296 h60 v46 Z
+             M1076 342 V258 h38 v84 Z
+             M1130 342 V300 h70 v42 Z" fill="#14050a"/>
+    <g fill="#5c1622">
+      <rect x="628" y="276" width="6" height="8"/><rect x="646" y="296" width="6" height="8"/>
+      <rect x="796" y="266" width="6" height="8"/><rect x="814" y="290" width="6" height="8"/>
+      <rect x="954" y="284" width="6" height="8"/><rect x="1088" y="274" width="6" height="8"/>
+    </g>
+
+    <!-- ground -->
+    <rect x="0" y="342" width="1200" height="58" fill="#0a0305"/>
+    <line x1="0" y1="342" x2="1200" y2="342" stroke="#800020" stroke-width="2"/>
+    <g class="road" stroke="#3a0e16" stroke-width="2">
+      <path d="M0 366 h18 M40 366 h18 M80 366 h18 M120 366 h18 M160 366 h18 M200 366 h18 M240 366 h18 M280 366 h18 M320 366 h18 M360 366 h18 M400 366 h18 M440 366 h18 M480 366 h18 M520 366 h18 M560 366 h18 M600 366 h18 M640 366 h18 M680 366 h18 M720 366 h18 M760 366 h18 M800 366 h18 M840 366 h18 M880 366 h18 M920 366 h18 M960 366 h18 M1000 366 h18 M1040 366 h18 M1080 366 h18 M1120 366 h18 M1160 366 h18 M1200 366 h18"/>
+    </g>
+
+    <!-- running cat -->
+    <g class="run">
+      <g transform="translate(0 300) scale(1.25)">
+        <g class="bob" fill="url(#catfill)" stroke="url(#catfill)" stroke-linecap="round">
+          <!-- tail -->
+          <path d="M12 14 C2 12 0 4 4 -2" fill="none" stroke-width="3.5"/>
+          <!-- body + head -->
+          <ellipse cx="30" cy="17" rx="19" ry="8.5" stroke="none"/>
+          <circle cx="50" cy="11" r="8" stroke="none"/>
+          <path d="M44 6 L45.5 -3 L50.5 4 Z M51 4 L56 -3 L57 7 Z" stroke-linejoin="round" stroke-width="1"/>
+          <circle cx="53.5" cy="10" r="1.4" fill="#3a0e16" stroke="none"/>
+          <path d="M58 13 h4 M58 15 l4 1.5" stroke="#5c1622" stroke-width="0.8" fill="none"/>
+          <!-- legs: stretched -->
+          <g class="fa" stroke-width="4" fill="none">
+            <path d="M43 21 L53 29"/><path d="M39 22 L47 31"/>
+            <path d="M17 21 L6 28"/><path d="M21 22 L12 31"/>
+          </g>
+          <!-- legs: gathered -->
+          <g class="fb" stroke-width="4" fill="none">
+            <path d="M42 22 L36 31"/><path d="M45 21 L41 31"/>
+            <path d="M16 22 L25 31"/><path d="M13 21 L20 31"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="18" fill="none" stroke="#3a0e16" stroke-width="1.5"/>
+
+  <!-- text -->
+  <text x="70" y="104" class="m" font-size="15" letter-spacing="3" fill="#c0304a">~/ HELLO, I'M</text>
+  <text x="66" y="184" class="t" font-size="92" font-weight="800" letter-spacing="-2" fill="url(#name)">justrussss</text>
+  <rect x="70" y="208" width="64" height="5" rx="2.5" fill="#c0304a"/>
+  <rect x="142" y="208" width="18" height="5" rx="2.5" fill="#800020"/>
+  <rect x="168" y="208" width="8" height="5" rx="2.5" fill="#5c1622"/>
+  <text x="70" y="250" class="m" font-size="15" letter-spacing="3" fill="#c0304a">WEB APPS · PYTHON · COMPUTER VISION · MAPS</text>
+</svg>
