@@ -19,6 +19,8 @@
 - **Computer vision** · Python, image classification for recycling (RecycLens)
 - **Ops & tooling** · Git, GitHub, Cloudflare, Brevo (email), SMS gateways
 
-  <p align = "center">
-    [FloodSense](https://github.com/Team-Flood-Sense/FloodSenseWeb) · [RecycLens](https://github.com/justrussss/RecycLens) · [Find My Coffee](https://github.com/justrussss/Find-My-Coffee) · [NoteSight]         (https://github.com/ey2ron/notesight) · [Others](https://github.com/justrussss?tab=repositories)
-  </p>
+ <p align="center">
+
+[FloodSense](https://github.com/Team-Flood-Sense/FloodSenseWeb) · [RecycLens](https://github.com/justrussss/RecycLens) · [Find My Coffee](https://github.com/justrussss/Find-My-Coffee) · [NoteSight](https://github.com/ey2ron/notesight) · [Others](https://github.com/justrussss?tab=repositories)
+
+ </p>
